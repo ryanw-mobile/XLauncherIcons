@@ -11,7 +11,7 @@ compose-bom = "2026.12.00"
 testRules = "1.7.0"
 kotlinter = "5.7.0"
 detekt = "1.23.8"
-mockk = "1.14.12"
+mockk = "1.14.13"
 kotlinx-coroutines-test = "1.11.0"
 
 # App configurations, not dependencies
